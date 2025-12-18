@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: domrec
+Version: 1.0.0
+Summary: Subdomain Recon & Enumeration Tool
+Author: manusi4hiu
+Requires-Python: >=3.9
+Description-Content-Type: text/markdown
+Requires-Dist: requests
+Requires-Dist: dnspython
+Requires-Dist: aiodns
+Requires-Dist: httpx

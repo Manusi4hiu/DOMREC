@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "domrec"
+version = "1.0.0"
+description = "Subdomain Recon & Enumeration Tool"
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [
+    { name = "manusi4hiu" }
+]
+
+dependencies = [
+    "requests",
+    "dnspython",
+    "aiodns",
+    "httpx"
+]
+
+[project.scripts]
+domrec = "domrec.cli:main"
+
+[tool.setuptools.package-data]
+domrec = ["wordlists/*.txt"]

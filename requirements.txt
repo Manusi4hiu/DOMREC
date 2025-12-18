@@ -1,0 +1,7 @@
+dnspython
+requests
+rich
+httpx
+aiodns
+cryptography
+jinja2
