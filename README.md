@@ -31,7 +31,7 @@ Requirements:
 - pip
 
 ```
-git clone https://github.com/<your-username>/domrec.git
+git clone https://github.com/manusi4hiu/domrec.git
 cd domrec
 pip install -r requirements.txt
 ````
